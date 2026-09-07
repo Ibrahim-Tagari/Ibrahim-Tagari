@@ -5,7 +5,7 @@
 
 ### Software Engineer | Full-Stack Developer | Systems & AI Enthusiast
 
-I'm a Computer Science graduate based in South Africa, currently pursuing an Honours degree in Computer Science at the University of Pretoria.
+I'm a Computer Science graduate based in South Africa.
 
 I enjoy designing and building **full-stack applications, backend systems, APIs, AI-powered applications, and software solutions that solve real-world problems**.
 
@@ -18,7 +18,7 @@ I'm particularly interested in the intersection of **software engineering, syste
 * 🎓 BSc Computer Science graduate from IIE Emeris
 * 💻 Focused on software engineering and full-stack development
 * 🤖 Interested in AI-powered applications and intelligent systems
-* 🏗️ Enjoy designing scalable backend systems and REST APIs
+* 🏗️ Enjoy designing scalable backend systems and APIs
 * ☁️ Experience working with cloud and deployment platforms
 * 📱 Interested in web, mobile, and cross-platform application development
 * 🎮 Interested in game development and interactive systems
