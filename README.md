@@ -164,7 +164,7 @@ Software Engineering
 
 ### 💬 Let's Build Something
 
-I'm always interested in **software engineering opportunities, interesting projects, collaboration, and learning from other developers.**
+I'm always interested in **New opportunities, interesting projects, collaboration, and learning from other developers.**
 
 **Build. Learn. Improve. Repeat.**
 
