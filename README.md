@@ -1,9 +1,8 @@
-![GitHub Repo Banner](https://ghrb.waren.build/banner?header=Hello+World%21&bg=00000000&color=000000&headerfont=Permanent+Marker&watermarkpos=bottom-right)
-<!-- Created with GitHub Repo Banner by Waren Gonzaga: https://ghrb.waren.build -->
+<img width="1600" height="400" alt="GithubBanner" src="https://github.com/user-attachments/assets/db99f5eb-2459-4731-867e-e10d2e2e9316" />
 
-# 👋 Hi, I'm Ibrahim
+# 👋 Hi, I'm Ibrahim Yusuf Tagari
 
-### Software Engineer | Full-Stack Developer | Systems & AI Enthusiast
+### Software Engineer | Cloud & DevOps | Full-Stack Developer | Systems, ML & AI Enthusiast
 
 I'm a Computer Science graduate based in South Africa.
 
