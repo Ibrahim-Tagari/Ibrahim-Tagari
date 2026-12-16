@@ -14,14 +14,17 @@ I'm particularly interested in the intersection of **software engineering, syste
 
 ## 🚀 About Me:
 
-* 🎓 BSc Computer Science graduate from IIE Emeris
-* 💻 Focused on software engineering and full-stack development
+* 🎓 BSc Computer and Infromation Science
+* 💻 Focused on software engineering, full-stack development, Data Analysis & Cybersecurity
 * 🤖 Interested in AI-powered applications and intelligent systems
-* 🏗️ Enjoy designing scalable backend systems and APIs
-* ☁️ Experience working with cloud and deployment platforms
+* 🏗️ Enjoy designing scalable Full-Stack systems and APIs
+* ☁️ Experience working with cloud and deployment platforms suc as AWS & Microsoft Azure
 * 📱 Interested in web, mobile, and cross-platform application development
 * 🎮 Interested in game development and interactive systems
-* 🌱 Always learning, experimenting, and building
+* 🌱 Always learning, experimenting, and building'
+
+## My Personal Portfolio (Website)
+https://ibrahim-tagari.vercel.app/
 
 ---
 
