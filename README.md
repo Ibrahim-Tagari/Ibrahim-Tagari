@@ -23,8 +23,13 @@ I'm particularly interested in the intersection of **software engineering, syste
 * 🎮 Interested in game development and interactive systems
 * 🌱 Always learning, experimenting, and building'
 
-## My Personal Portfolio (Website)
-https://ibrahim-tagari.vercel.app/
+---
+
+## 🌐 Socials:
+
+<a href="https://ibrahim-tagari.vercel.app/"><img src="./portfolio-badge.png" alt="Portfolio" height="28"></a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/ibrahim-tagari-9aa73b293/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ibrahim_tagari_/)
 
 ---
 
@@ -153,14 +158,6 @@ Software Engineering
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Ibrahim-Tagari&hide_title=true&show_icons=true&include_all_commits=true&theme=radical)](https://github-stats-extended.vercel.app/api?username=Ibrahim-Tagari&hide_title=true&show_icons=true&include_all_commits=true&theme=radical)
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Ibrahim-Tagari&hide_progress=true&langs_count=5&hide_values=true&theme=radical)](https://github-stats-extended.vercel.app/api/top-langs?username=Ibrahim-Tagari&hide_progress=true&langs_count=5&hide_values=true&theme=radical)
-
----
-
-## 🌐 Socials:
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://ibrahim-tagari.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/ibrahim-tagari-9aa73b293/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ibrahim_tagari_/)
 
 ---
 
